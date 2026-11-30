@@ -26,3 +26,9 @@ npm run build
 El workflow `.github/workflows/deploy.yml` construye y publica el sitio cuando se actualiza `main` o `master`. Astro obtiene el nombre del repositorio desde `GITHUB_REPOSITORY` y configura automáticamente la ruta base para páginas de proyecto.
 
 En el repositorio de GitHub, configura **Settings → Pages → Build and deployment → Source → GitHub Actions**. Después de subir el proyecto, el workflow publicará el sitio.
+
+## Licencia
+
+Copyright (C) 2026 Vaquita contributors.
+
+Este proyecto está bajo la licencia **GNU General Public License v3.0 (GPL-3.0-only)**. Consulta el archivo [LICENSE](LICENSE) para ver el texto completo. Las dependencias de terceros mantienen sus propias licencias.
